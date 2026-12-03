@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T09:09:34Z",
+  "updated_at": "2026-12-03T11:45:58Z",
   "products": {
     "696652212a9ef2fa": {
       "last_price": 100.0,
@@ -50100,7 +50100,7 @@
       "url": "https://www.dealnews.com/Energizer-MAX-Alkaline-AA-or-AAA-Batteries-32-Pack-for-12-free-shipping/22435265.html?iref=rss",
       "sku": null,
       "first_seen": "2026-11-27T01:19:16Z",
-      "last_seen": "2026-12-02T09:09:32Z",
+      "last_seen": "2026-12-03T11:45:56Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -51050,7 +51050,7 @@
       "url": "https://www.dealnews.com/Happy-DEWALT-SGIVING-Tools-Deals-at-Woot-Up-to-66-off-Extra-20-off-free-shipping-w-Prime/22443210.html?iref=rss-c196",
       "sku": null,
       "first_seen": "2026-11-28T11:16:26Z",
-      "last_seen": "2026-11-28T12:17:20Z",
+      "last_seen": "2026-12-03T11:45:57Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -52009,7 +52009,7 @@
       "url": "https://www.dealnews.com/Little-Giant-Ladders-Multi-M22-22-Foot-Telescoping-Multi-Position-Ladder-for-189-free-shipping/22447560.html?iref=rss",
       "sku": null,
       "first_seen": "2026-11-29T22:10:17Z",
-      "last_seen": "2026-12-02T09:09:32Z",
+      "last_seen": "2026-12-03T11:45:56Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -52100,7 +52100,7 @@
       "url": "https://www.dealnews.com/Lowes-Cyber-Monday-Bathroom-Storage-Deals-Up-to-143-off-free-shipping-w-25/22447490.html?iref=rss",
       "sku": null,
       "first_seen": "2026-11-29T21:17:17Z",
-      "last_seen": "2026-12-02T09:09:32Z",
+      "last_seen": "2026-12-03T11:45:56Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -52963,7 +52963,7 @@
       "url": "https://www.dealnews.com/Lowes-Fire-Pits-Accessories-Deals-Up-to-40-off-free-shipping-w-25/22455586.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-01T16:10:32Z",
-      "last_seen": "2026-12-02T09:09:32Z",
+      "last_seen": "2026-12-03T11:45:56Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53046,6 +53046,68 @@
       "sku": null,
       "first_seen": "2026-12-02T06:54:54Z",
       "last_seen": "2026-12-02T09:09:34Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:45549307b1493c67": {
+      "title": "Lowe's Holiday Tools Deals: 2 free tools w/ purchases + free shipping w/ $25",
+      "url": "https://www.dealnews.com/Lowes-Holiday-Tools-Deals-2-free-tools-w-purchases-free-shipping-w-25/22462020.html?iref=rss-c196",
+      "sku": null,
+      "first_seen": "2026-12-03T09:17:21Z",
+      "last_seen": "2026-12-03T11:45:57Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:c6bfba7770729c4d": {
+      "title": "Lowe's December Deal Drops: Up to 57% off + free shipping w/ $25",
+      "url": "https://www.dealnews.com/Lowes-December-Deal-Drops-Up-to-57-off-free-shipping-w-25/22462004.html?iref=rss-c196",
+      "sku": null,
+      "first_seen": "2026-12-03T09:12:46Z",
+      "last_seen": "2026-12-03T11:45:57Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:4364c6730c41894b": {
+      "price_history": [
+        {
+          "at": "2026-12-03T11:45:56Z",
+          "price": 12.0,
+          "source": "DealNews • Latest"
+        }
+      ],
+      "last_price": 12.0,
+      "lowest_price": 12.0,
+      "title": "SunButter Creamy Sunflower Seed Butter To Go Cups 36-Pack for $12 + free shipping w/ Prime",
+      "url": "https://www.dealnews.com/Sun-Butter-Creamy-Sunflower-Seed-Butter-To-Go-Cups-36-Pack-for-12-free-shipping-w-Prime/22462167.html?iref=rss-c196",
+      "sku": null,
+      "first_seen": "2026-12-03T11:34:49Z",
+      "last_seen": "2026-12-03T11:45:57Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:3fa4440e27e01c74": {
+      "price_history": [
+        {
+          "at": "2026-12-03T11:45:58Z",
+          "price": 199.99,
+          "source": "Slickdeals • Popular"
+        }
+      ],
+      "last_price": 199.99,
+      "lowest_price": 199.99,
+      "title": "EGO Power+ 56-Volt 15\" String Trimmer & 530 CFM Blower Combo Kit with 2.5Ah Battery and 210W Standard Charger, ST1502LB $199.99",
+      "url": "https://slickdeals.net/f/20466252-ego-power-56-volt-15-string-trimmer-530-cfm-blower-combo-kit-with-2-5ah-battery-and-210w-standard-charger-st1502lb-199-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "sku": null,
+      "first_seen": "2026-12-03T08:33:42Z",
+      "last_seen": "2026-12-03T11:45:58Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
