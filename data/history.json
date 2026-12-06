@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:55:36Z",
+  "updated_at": "2026-12-06T11:44:00Z",
   "products": {
     "696652212a9ef2fa": {
       "last_price": 100.0,
@@ -1687,7 +1687,7 @@
       "url": "https://www.dealnews.com/Lowes-Back-Aisle-Sale-Clearance-Deals-Up-to-60-off-free-shipping-w-35/22467171.html?iref=rss-c196",
       "sku": null,
       "first_seen": "2026-08-17T12:09:03Z",
-      "last_seen": "2026-12-06T02:55:35Z",
+      "last_seen": "2026-12-06T11:43:59Z",
       "deal_type": "CLEARANCE",
       "deal_types": [
         "CLEARANCE"
@@ -34479,15 +34479,20 @@
           "at": "2026-10-20T21:56:36Z",
           "price": 62.05,
           "source": "Slickdeals • Frontpage"
+        },
+        {
+          "at": "2026-12-06T11:44:00Z",
+          "price": 51.1,
+          "source": "Slickdeals • Frontpage"
         }
       ],
-      "last_price": 62.05,
-      "lowest_price": 62.05,
-      "title": "1161-pc LEGO Botanicals Flower Arrangement Artificial Flowers Set (10345) $62.05 + Free S&H",
-      "url": "https://slickdeals.net/f/20182155-1161-piece-lego-botanicals-flower-arrangement-building-set-62-04-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "last_price": 51.1,
+      "lowest_price": 51.1,
+      "title": "1161-pc LEGO Botanicals Flower Arrangement Artificial Flowers Set (10345) $51.10 + Free S&H",
+      "url": "https://slickdeals.net/f/20483559-lego-botanicals-flower-arrangement-artificial-flowers-building-set-51-09?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "sku": null,
       "first_seen": "2026-10-20T21:31:22Z",
-      "last_seen": "2026-10-20T21:56:36Z",
+      "last_seen": "2026-12-06T11:44:00Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53056,7 +53061,7 @@
       "url": "https://www.dealnews.com/Lowes-Holiday-Tools-Deals-2-free-tools-w-purchases-free-shipping-w-25/22462020.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-03T09:17:21Z",
-      "last_seen": "2026-12-06T02:55:33Z",
+      "last_seen": "2026-12-06T11:43:58Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53067,7 +53072,7 @@
       "url": "https://www.dealnews.com/Lowes-December-Deal-Drops-Up-to-57-off-free-shipping-w-25/22462004.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-03T09:12:46Z",
-      "last_seen": "2026-12-06T02:55:33Z",
+      "last_seen": "2026-12-06T11:43:58Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53127,7 +53132,7 @@
       "url": "https://www.dealnews.com/Lowes-Essentials-AA-or-AAA-Alkaline-Batteries-12-Pack-for-3-50-free-shipping/22463114.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-04T02:18:37Z",
-      "last_seen": "2026-12-06T02:55:33Z",
+      "last_seen": "2026-12-06T11:43:58Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53147,7 +53152,7 @@
       "url": "https://www.dealnews.com/products/Kobalt/Kobalt-4-V-Max-1-4-Cordless-Screwdriver/567912.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-03T22:13:14Z",
-      "last_seen": "2026-12-06T02:55:33Z",
+      "last_seen": "2026-12-06T11:43:58Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53289,7 +53294,7 @@
       "url": "https://www.dealnews.com/products/De-Walt/De-Walt-20-V-Max-1-2-Keyless-Brushless-Cordless-Drill-w-Battery-Charger/568189.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-04T19:59:13Z",
-      "last_seen": "2026-12-06T02:55:33Z",
+      "last_seen": "2026-12-06T11:43:58Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53309,7 +53314,7 @@
       "url": "https://www.dealnews.com/products/Craftsman/Craftsman-Versastack-Rolling-Tool-Box/485879.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-04T19:54:47Z",
-      "last_seen": "2026-12-06T02:55:33Z",
+      "last_seen": "2026-12-06T11:43:58Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53329,7 +53334,7 @@
       "url": "https://www.dealnews.com/Lowes-Garage-Tool-Storage-Deals-for-From-89-free-shipping-w-25/22465310.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-04T19:48:35Z",
-      "last_seen": "2026-12-06T02:55:33Z",
+      "last_seen": "2026-12-06T11:43:58Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53340,7 +53345,7 @@
       "url": "https://www.dealnews.com/Kobalt-Tools-Outdoor-Power-Equipment-Deals-at-Lowes-for-Up-to-47-off-free-shipping-w-25/22465295.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-04T19:43:27Z",
-      "last_seen": "2026-12-06T02:55:33Z",
+      "last_seen": "2026-12-06T11:43:58Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53371,7 +53376,7 @@
       "url": "https://www.dealnews.com/Lowes-Christmas-Decorations-Deals-Up-to-50-off-free-shipping-w-25/22465254.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-04T19:06:55Z",
-      "last_seen": "2026-12-06T02:55:33Z",
+      "last_seen": "2026-12-06T11:43:58Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53431,7 +53436,7 @@
       "url": "https://www.dealnews.com/De-Walt-Tool-Deals-at-Lowes-Up-to-249-off-free-shipping-w-25/22465212.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-04T18:40:10Z",
-      "last_seen": "2026-12-06T02:55:33Z",
+      "last_seen": "2026-12-06T11:43:58Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53811,7 +53816,7 @@
       "url": "https://www.dealnews.com/Lowes-Holiday-Refrigerator-Deals-Up-to-41-off-free-delivery-w-1-499/22467142.html?iref=rss-c196",
       "sku": null,
       "first_seen": "2026-12-05T13:42:07Z",
-      "last_seen": "2026-12-06T02:55:35Z",
+      "last_seen": "2026-12-06T11:43:59Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53831,7 +53836,7 @@
       "url": "https://www.dealnews.com/products/De-Walt/De-Walt-20-V-Max-XR-Blower-Kit-with-Battery-Charger/171616.html?iref=rss-c196",
       "sku": null,
       "first_seen": "2026-12-05T11:57:23Z",
-      "last_seen": "2026-12-06T02:55:35Z",
+      "last_seen": "2026-12-06T11:43:59Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53922,7 +53927,7 @@
       "url": "https://www.dealnews.com/Lowes-Outdoor-December-Deal-Drops-Up-to-66-off-free-shipping-w-25/22467209.html?iref=rss-c196",
       "sku": null,
       "first_seen": "2026-12-05T15:57:46Z",
-      "last_seen": "2026-12-06T02:55:35Z",
+      "last_seen": "2026-12-06T11:43:59Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53933,7 +53938,7 @@
       "url": "https://www.dealnews.com/Lowes-December-Deal-Drops-on-Tools-Up-to-57-off-free-shipping-w-25/22467208.html?iref=rss-c196",
       "sku": null,
       "first_seen": "2026-12-05T15:53:08Z",
-      "last_seen": "2026-12-06T02:55:35Z",
+      "last_seen": "2026-12-06T11:43:59Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -54005,6 +54010,26 @@
       "sku": null,
       "first_seen": "2026-12-06T01:19:45Z",
       "last_seen": "2026-12-06T02:55:35Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:3dfd922d21e12dc4": {
+      "price_history": [
+        {
+          "at": "2026-12-06T11:44:00Z",
+          "price": 50.0,
+          "source": "Slickdeals • Popular"
+        }
+      ],
+      "last_price": 50.0,
+      "lowest_price": 50.0,
+      "title": "SKIL 15 -Piece Carbide-tipped Router Bit Set $50",
+      "url": "https://www.lowes.com/pd/SKIL-15-...5015369239",
+      "sku": null,
+      "first_seen": "2026-12-06T06:07:43Z",
+      "last_seen": "2026-12-06T11:44:00Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
