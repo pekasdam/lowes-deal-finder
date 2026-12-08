@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T10:50:42Z",
+  "updated_at": "2026-12-08T22:10:29Z",
   "products": {
     "696652212a9ef2fa": {
       "last_price": 100.0,
@@ -1687,7 +1687,7 @@
       "url": "https://www.dealnews.com/Lowes-Back-Aisle-Sale-Clearance-Deals-Up-to-60-off-free-shipping-w-35/22467171.html?iref=rss",
       "sku": null,
       "first_seen": "2026-08-17T12:09:03Z",
-      "last_seen": "2026-12-08T10:50:39Z",
+      "last_seen": "2026-12-08T22:10:26Z",
       "deal_type": "CLEARANCE",
       "deal_types": [
         "CLEARANCE"
@@ -34714,15 +34714,20 @@
           "at": "2026-12-08T00:01:01Z",
           "price": 40.0,
           "source": "DealNews • Lowe's"
+        },
+        {
+          "at": "2026-12-08T22:10:26Z",
+          "price": 35.0,
+          "source": "DealNews • Lowe's"
         }
       ],
-      "last_price": 40.0,
+      "last_price": 35.0,
       "lowest_price": 35.0,
-      "title": "DeWalt Elite Series 100-Piece 1/4\" Impact Driver Bit Set for $40 + free shipping",
-      "url": "https://www.dealnews.com/products/De-Walt/De-Walt-Elite-Series-100-Piece-1-4-Impact-Driver-Bit-Set/569222.html?iref=rss",
+      "title": "DeWalt Elite Series 100-Piece 1/4\" Impact Driver Bit Set for $35 + free shipping",
+      "url": "https://www.dealnews.com/products/De-Walt/De-Walt-Elite-Series-100-Piece-1-4-Impact-Driver-Bit-Set/569682.html?iref=rss-c196",
       "sku": null,
       "first_seen": "2026-10-21T01:07:48Z",
-      "last_seen": "2026-12-08T10:50:39Z",
+      "last_seen": "2026-12-08T22:10:28Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53071,7 +53076,7 @@
       "url": "https://www.dealnews.com/Lowes-Holiday-Tools-Deals-2-free-tools-w-purchases-free-shipping-w-25/22462020.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-03T09:17:21Z",
-      "last_seen": "2026-12-08T10:50:39Z",
+      "last_seen": "2026-12-08T22:10:26Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53082,7 +53087,7 @@
       "url": "https://www.dealnews.com/Lowes-December-Deal-Drops-Up-to-57-off-free-shipping-w-25/22462004.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-03T09:12:46Z",
-      "last_seen": "2026-12-08T10:50:39Z",
+      "last_seen": "2026-12-08T22:10:26Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53826,7 +53831,7 @@
       "url": "https://www.dealnews.com/Lowes-Holiday-Refrigerator-Deals-Up-to-41-off-free-delivery-w-1-499/22467142.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-05T13:42:07Z",
-      "last_seen": "2026-12-08T10:50:39Z",
+      "last_seen": "2026-12-08T22:10:26Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53937,7 +53942,7 @@
       "url": "https://www.dealnews.com/Lowes-Outdoor-December-Deal-Drops-Up-to-66-off-free-shipping-w-25/22467209.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-05T15:57:46Z",
-      "last_seen": "2026-12-08T10:50:39Z",
+      "last_seen": "2026-12-08T22:10:26Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -53948,7 +53953,7 @@
       "url": "https://www.dealnews.com/Lowes-December-Deal-Drops-on-Tools-Up-to-57-off-free-shipping-w-25/22467208.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-05T15:53:08Z",
-      "last_seen": "2026-12-08T10:50:39Z",
+      "last_seen": "2026-12-08T22:10:26Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -54081,7 +54086,7 @@
       "url": "https://www.dealnews.com/Kobalt-6-Piece-Impact-Socket-Adapter-Set-for-8-free-shipping/22470152.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-06T22:21:00Z",
-      "last_seen": "2026-12-08T10:50:39Z",
+      "last_seen": "2026-12-08T22:10:26Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -54101,7 +54106,7 @@
       "url": "https://www.dealnews.com/products/Kobalt/Kobalt-10-Cross-Cutting-Multi-Saw/498128.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-06T22:10:55Z",
-      "last_seen": "2026-12-08T10:50:39Z",
+      "last_seen": "2026-12-08T22:10:26Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -54121,7 +54126,7 @@
       "url": "https://www.dealnews.com/products/Worx-Tools/Worx-Turbine-Corded-Electric-Handheld-Leaf-Blower/568892.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-06T21:49:53Z",
-      "last_seen": "2026-12-08T10:50:39Z",
+      "last_seen": "2026-12-08T22:10:26Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -54161,7 +54166,7 @@
       "url": "https://www.dealnews.com/products/Kobalt/Kobalt-General-Construction-Tool-Pouch/568949.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-07T02:37:00Z",
-      "last_seen": "2026-12-08T10:50:39Z",
+      "last_seen": "2026-12-08T22:10:26Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -54221,7 +54226,7 @@
       "url": "https://www.dealnews.com/products/Kobalt/Kobalt-24-V-2-Ah-Lithium-Ion-Battery-Charger-Starter-Kit/569224.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-07T18:51:47Z",
-      "last_seen": "2026-12-08T10:50:39Z",
+      "last_seen": "2026-12-08T22:10:26Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -54241,7 +54246,7 @@
       "url": "https://www.dealnews.com/products/General-Electric/GE-Profile-Opal-Mini-36-lb-Portable-Countertop-Nugget-Ice-Maker/569218.html?iref=rss",
       "sku": null,
       "first_seen": "2026-12-07T18:19:32Z",
-      "last_seen": "2026-12-08T10:50:39Z",
+      "last_seen": "2026-12-08T22:10:26Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
@@ -54542,6 +54547,317 @@
       "sku": null,
       "first_seen": "2026-12-07T22:34:44Z",
       "last_seen": "2026-12-08T00:01:04Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:72fce62a07d6e384": {
+      "price_history": [
+        {
+          "at": "2026-12-08T22:10:26Z",
+          "price": 299.0,
+          "source": "DealNews • Lowe's"
+        }
+      ],
+      "last_price": 299.0,
+      "lowest_price": 299.0,
+      "title": "DeWalt 20V 8Ah & 4Ah Battery & Charger Starter Kit w/ 2 Free Tools for $299 + free shipping",
+      "url": "https://www.dealnews.com/products/De-Walt/De-Walt-20-V-8-Ah-4-Ah-Battery-Charger-Starter-Kit/569699.html?iref=rss",
+      "sku": null,
+      "first_seen": "2026-12-08T19:03:52Z",
+      "last_seen": "2026-12-08T22:10:26Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:6c1e7685dce31e1f": {
+      "price_history": [
+        {
+          "at": "2026-12-08T22:10:26Z",
+          "price": 249.0,
+          "source": "DealNews • Lowe's"
+        }
+      ],
+      "last_price": 249.0,
+      "lowest_price": 249.0,
+      "title": "Kobalt 24V 4-Tool Brushless Combo Kit w/ Drill/Driver, Impact Driver, Sander, & Circular Saw for $249 + 2 free tools + free shipping",
+      "url": "https://www.dealnews.com/products/Kobalt/Kobalt-24-V-4-Tool-Brushless-Combo-Kit-w-Drill-Driver-Impact-Driver-Sander-Circular-Saw/569694.html?iref=rss-c196",
+      "sku": null,
+      "first_seen": "2026-12-08T18:47:56Z",
+      "last_seen": "2026-12-08T22:10:28Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:1c3d4cb53ecc85b5": {
+      "price_history": [
+        {
+          "at": "2026-12-08T22:10:26Z",
+          "price": 39.0,
+          "source": "DealNews • Lowe's"
+        }
+      ],
+      "last_price": 39.0,
+      "lowest_price": 39.0,
+      "title": "Lowe's Luxury Appliances Sale: Up to 47% off + extra 5% to 20% off + $39 delivery",
+      "url": "https://www.dealnews.com/Lowes-Luxury-Appliances-Sale-Up-to-47-off-extra-5-to-20-off-39-delivery/22477692.html?iref=rss-c196",
+      "sku": null,
+      "first_seen": "2026-12-08T18:38:41Z",
+      "last_seen": "2026-12-08T22:10:28Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:9e475859af799d3d": {
+      "price_history": [
+        {
+          "at": "2026-12-08T22:10:26Z",
+          "price": 99.0,
+          "source": "DealNews • Lowe's"
+        }
+      ],
+      "last_price": 99.0,
+      "lowest_price": 99.0,
+      "title": "DeWalt 20V Max XR Oscillating Multi-Tool Kit for $99 + free shipping",
+      "url": "https://www.dealnews.com/products/De-Walt/De-Walt-20-V-Max-XR-Oscillating-Multi-Tool-Kit/491448.html?iref=rss-c196",
+      "sku": null,
+      "first_seen": "2026-12-08T18:22:09Z",
+      "last_seen": "2026-12-08T22:10:28Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:872a0f59a69b7ce3": {
+      "price_history": [
+        {
+          "at": "2026-12-08T22:10:27Z",
+          "price": 10.0,
+          "source": "DealNews • Latest"
+        }
+      ],
+      "last_price": 10.0,
+      "lowest_price": 10.0,
+      "title": "Hygge Games I Should Have Known That Trivia Game for $10 + free shipping w/ Prime",
+      "url": "https://www.dealnews.com/Hygge-Games-I-Should-Have-Known-That-Trivia-Game-for-10-free-shipping-w-Prime/22477940.html?iref=rss",
+      "sku": null,
+      "first_seen": "2026-12-08T21:50:05Z",
+      "last_seen": "2026-12-08T22:10:27Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:3bb18c2a5fe38714": {
+      "price_history": [
+        {
+          "at": "2026-12-08T22:10:27Z",
+          "price": 19.0,
+          "source": "DealNews • Latest"
+        }
+      ],
+      "last_price": 19.0,
+      "lowest_price": 19.0,
+      "title": "Floral Washable Hallway Runner Rug for $19 + free shipping w/ Prime",
+      "url": "https://www.dealnews.com/Floral-Washable-Hallway-Runner-Rug-for-19-free-shipping-w-Prime/22477906.html?iref=rss-c196",
+      "sku": null,
+      "first_seen": "2026-12-08T21:29:20Z",
+      "last_seen": "2026-12-08T22:10:28Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:87afdc650001ef9f": {
+      "price_history": [
+        {
+          "at": "2026-12-08T22:10:27Z",
+          "price": 249.0,
+          "source": "DealNews • Latest"
+        }
+      ],
+      "last_price": 249.0,
+      "lowest_price": 249.0,
+      "title": "Garmin inReach Mini 2 Handheld GPS for $249 + free shipping",
+      "url": "https://www.dealnews.com/products/Garmin/Garmin-in-Reach-Mini-2-Handheld-GPS/497718.html?iref=rss",
+      "sku": null,
+      "first_seen": "2026-12-08T21:08:39Z",
+      "last_seen": "2026-12-08T22:10:27Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:d100f5bf17487b8d": {
+      "price_history": [
+        {
+          "at": "2026-12-08T22:10:27Z",
+          "price": 60.0,
+          "source": "DealNews • Latest"
+        }
+      ],
+      "last_price": 60.0,
+      "lowest_price": 60.0,
+      "title": "Birdfy Rookie 2K Smart Bird Feeder w/ Camera for $60 + free shipping",
+      "url": "https://www.dealnews.com/Birdfy-Rookie-2-K-Smart-Bird-Feeder-w-Camera-for-60-free-shipping/22477875.html?iref=rss-c196",
+      "sku": null,
+      "first_seen": "2026-12-08T20:49:53Z",
+      "last_seen": "2026-12-08T22:10:28Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:6919485b078a848c": {
+      "price_history": [
+        {
+          "at": "2026-12-08T22:10:27Z",
+          "price": 139.0,
+          "source": "DealNews • Latest"
+        }
+      ],
+      "last_price": 139.0,
+      "lowest_price": 139.0,
+      "title": "Aura Carver Mat 10\" Digital Picture Frame for $139 + free shipping",
+      "url": "https://www.dealnews.com/Aura-Carver-Mat-10-Digital-Picture-Frame-for-139-free-shipping/22477852.html?iref=rss",
+      "sku": null,
+      "first_seen": "2026-12-08T20:39:19Z",
+      "last_seen": "2026-12-08T22:10:27Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:2272e72d832fc3ed": {
+      "price_history": [
+        {
+          "at": "2026-12-08T22:10:27Z",
+          "price": 18.0,
+          "source": "DealNews • Latest"
+        }
+      ],
+      "last_price": 18.0,
+      "lowest_price": 18.0,
+      "title": "Manual Snow Cone Machine w/ Ice Cube Tray for $18 + free shipping w/ Prime",
+      "url": "https://www.dealnews.com/Manual-Snow-Cone-Machine-w-Ice-Cube-Tray-for-18-free-shipping-w-Prime/22477849.html?iref=rss-c196",
+      "sku": null,
+      "first_seen": "2026-12-08T20:33:58Z",
+      "last_seen": "2026-12-08T22:10:28Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:3b2bc72fd80f4bbd": {
+      "price_history": [
+        {
+          "at": "2026-12-08T22:10:28Z",
+          "price": 46.0,
+          "source": "DealNews • Home & Garden"
+        }
+      ],
+      "last_price": 46.0,
+      "lowest_price": 46.0,
+      "title": "Best Choice 6-Ft. Artificial Pine Christmas Tree for $46 + free shipping",
+      "url": "https://www.dealnews.com/products/Best-Choice/Best-Choice-6-Ft-Artificial-Pine-Christmas-Tree/71401.html?iref=rss-c196",
+      "sku": null,
+      "first_seen": "2026-12-08T19:36:31Z",
+      "last_seen": "2026-12-08T22:10:28Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:5a7cdfa4c2ba6a31": {
+      "price_history": [
+        {
+          "at": "2026-12-08T22:10:28Z",
+          "price": 25.0,
+          "source": "DealNews • Home & Garden"
+        }
+      ],
+      "last_price": 25.0,
+      "lowest_price": 25.0,
+      "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer for $25 + free shipping w/ Prime",
+      "url": "https://www.dealnews.com/Fullstar-Pro-Original-Vegetable-Chopper-Spiralizer-for-25-free-shipping-w-Prime/22477734.html?iref=rss-c196",
+      "sku": null,
+      "first_seen": "2026-12-08T19:11:53Z",
+      "last_seen": "2026-12-08T22:10:28Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:89cb84682c1de604": {
+      "title": "Walmart Food Rollbacks: Up to 53% off, from 27-cents + free shipping w/ $35",
+      "url": "https://www.dealnews.com/Walmart-Food-Rollbacks-Up-to-53-off-from-27-cents-free-shipping-w-35/22477615.html?iref=rss-c196",
+      "sku": null,
+      "first_seen": "2026-12-08T17:45:27Z",
+      "last_seen": "2026-12-08T22:10:28Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:aada970b1da0076f": {
+      "price_history": [
+        {
+          "at": "2026-12-08T22:10:28Z",
+          "price": 100.0,
+          "source": "DealNews • Home & Garden"
+        }
+      ],
+      "last_price": 100.0,
+      "lowest_price": 100.0,
+      "title": "Worx Pegasus Folding Work Table & Sawhorse w/ Storage Bins for $100 + free shipping",
+      "url": "https://www.dealnews.com/products/Worx-Tools/Worx-Pegasus-Folding-Work-Table-Sawhorse-w-Storage-Bins/569659.html?iref=rss-c196",
+      "sku": null,
+      "first_seen": "2026-12-08T16:51:31Z",
+      "last_seen": "2026-12-08T22:10:28Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:8cc9cdb310336c1d": {
+      "price_history": [
+        {
+          "at": "2026-12-08T22:10:28Z",
+          "price": 29.0,
+          "source": "DealNews • Home & Garden"
+        }
+      ],
+      "last_price": 29.0,
+      "lowest_price": 29.0,
+      "title": "Chef Preserve Reusable Vacuum Sealer Bags 30-Pack for $29 + free shipping w/ Prime",
+      "url": "https://www.dealnews.com/Chef-Preserve-Reusable-Vacuum-Sealer-Bags-30-Pack-for-29-free-shipping-w-Prime/22477540.html?iref=rss-c196",
+      "sku": null,
+      "first_seen": "2026-12-08T16:44:31Z",
+      "last_seen": "2026-12-08T22:10:28Z",
+      "deal_type": "REGULAR DEAL",
+      "deal_types": [
+        "REGULAR DEAL"
+      ]
+    },
+    "title:ef9ef52bccbaa98d": {
+      "price_history": [
+        {
+          "at": "2026-12-08T22:10:29Z",
+          "price": 2.97,
+          "source": "Slickdeals • Popular"
+        }
+      ],
+      "last_price": 2.97,
+      "lowest_price": 2.97,
+      "title": "11.8-Oz Ritz Fresh Stacks Original Crackers (8 Multi Snack Packs) $2.97",
+      "url": "https://slickdeals.net/f/20499846-11-8-oz-ritz-fresh-stacks-original-crackers-8-multi-snack-packs-2-97?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "sku": null,
+      "first_seen": "2026-12-08T19:38:45Z",
+      "last_seen": "2026-12-08T22:10:29Z",
       "deal_type": "REGULAR DEAL",
       "deal_types": [
         "REGULAR DEAL"
